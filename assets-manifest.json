@@ -1,0 +1,142 @@
+{
+  "assets": [
+    {
+      "height": 1218,
+      "id": "pin",
+      "originalFilename": "31c5617c-24eb-437b-99f4-6cc5045a81a8.png",
+      "pngPath": "assets/pin.png",
+      "processedPath": "assets/pin.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "ProductGrid",
+        "ProductDialog",
+        "GiftBox"
+      ],
+      "width": 746,
+      "originalUploadFilename": "Charming duck doctor enamel pin(1).webp"
+    },
+    {
+      "height": 1342,
+      "id": "aesop",
+      "originalFilename": "Polished metal tube with black cap.png",
+      "pngPath": "assets/aesop.png",
+      "processedPath": "assets/aesop.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "ProductGrid",
+        "ProductDialog",
+        "GiftBox"
+      ],
+      "width": 435,
+      "originalUploadFilename": "Polished metal tube with black cap(1).webp"
+    },
+    {
+      "height": 1502,
+      "id": "rosken",
+      "originalFilename": "Isolated white tube with cap.png",
+      "pngPath": "assets/rosken.png",
+      "processedPath": "assets/rosken.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "ProductGrid",
+        "ProductDialog",
+        "GiftBox"
+      ],
+      "width": 613,
+      "originalUploadFilename": "Isolated white tube with cap(1).webp"
+    },
+    {
+      "height": 1275,
+      "id": "daiso",
+      "originalFilename": "Clean transparent packaged product cutout.png",
+      "pngPath": "assets/daiso.png",
+      "processedPath": "assets/daiso.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "ProductGrid",
+        "ProductDialog",
+        "GiftBox",
+        "FingerCotGuide"
+      ],
+      "width": 878,
+      "originalUploadFilename": "Clean transparent packaged product cutout(1).webp"
+    },
+    {
+      "height": 560,
+      "id": "diver",
+      "originalFilename": "Festive Trio of Christmas Ducks.png",
+      "pngPath": "assets/diver.png",
+      "processedPath": "assets/diver.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "WelcomeScene",
+        "GiftBox",
+        "MRTScene",
+        "WorkScene"
+      ],
+      "width": 627,
+      "originalUploadFilename": "Festive Trio of Christmas Ducks(3).webp"
+    },
+    {
+      "height": 719,
+      "id": "glasses",
+      "originalFilename": "Festive Trio of Christmas Ducks.png",
+      "pngPath": "assets/glasses.png",
+      "processedPath": "assets/glasses.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "WelcomeScene",
+        "GiftBox",
+        "MoneyScene",
+        "ChristmasLetter"
+      ],
+      "width": 416,
+      "originalUploadFilename": "Festive Trio of Christmas Ducks(3).webp"
+    },
+    {
+      "height": 610,
+      "id": "doctor",
+      "originalFilename": "Festive Trio of Christmas Ducks.png",
+      "pngPath": "assets/doctor.png",
+      "processedPath": "assets/doctor.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "WelcomeScene",
+        "CareGuide",
+        "PublicScene",
+        "DoctorInteraction"
+      ],
+      "width": 461,
+      "originalUploadFilename": "Festive Trio of Christmas Ducks(3).webp"
+    },
+    {
+      "height": 724,
+      "id": "trio",
+      "originalFilename": "Festive Trio of Christmas Ducks.png",
+      "pngPath": "assets/trio.png",
+      "processedPath": "assets/trio.webp",
+      "processing": "主体裁切、透明边缘清理；保留商品文字、颜色和比例。",
+      "transparentBackground": true,
+      "usedBy": [
+        "ChristmasClosing"
+      ],
+      "width": 2154,
+      "originalUploadFilename": "Festive Trio of Christmas Ducks(3).webp"
+    }
+  ],
+  "version": 1,
+  "uploadAudit": {
+    "suppliedLocalImages": 5,
+    "inspectedLocalImages": 5,
+    "importantUploadedImagesUnused": [],
+    "allProductsHavePngAndWebp": true,
+    "independentCharacterImages": 3
+  }
+}
